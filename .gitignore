@@ -1,0 +1,121 @@
+# Build results
+bin/
+obj/
+out/
+dist/
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+*.vrb
+*.swp
+*.swo
+*~
+
+# User-specific files
+*.userprefs
+*.usercache
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+.nuget/
+
+# ReSharper
+.resharper
+.resharper.user
+_ReSharper*/
+*_i.c
+*_p.c
+*_i.h
+*.ilk
+*.meta
+*.obj
+*.pch
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+# Rider
+.idea/
+*.sln.iml
+.idea_modules/
+
+# Local test results
+TestResults/
+coverage/
+.coverage
+*.trx
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+*.cab
+
+# Local appsettings
+appsettings.*.json
+appsettings.local.json
+
+# Rider folders
+.idea/
+
+# Build output
+*.zip
+*.tar.gz
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# IDE generated files
+.classpath
+.c9/
+*.launch
+.settingspath
+*.sublime-workspace
+
+# Node.js
+node_modules/
+npm-debug.log
+
+# Python
+*.py[cod]
+__pycache__/
+
+# Certificates
+*.pfx
+*.cer
+*.key
+
+# Logs
+logs/
+*.log
+
+# Database files
+*.db
+*.mdf
+*.ldf
